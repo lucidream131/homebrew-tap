@@ -25,16 +25,16 @@ Official Homebrew Cask distribution tap for macOS apps by [@lucidream131](https:
 ### Install
 
 ```bash
-brew install --cask --no-quarantine lucidream131/tap/pyxis
+brew install --cask lucidream131/tap/pyxis
 ```
 
-> **Why `--no-quarantine`?** Pyxis uses ad-hoc signing without paid Apple Developer ID notarization. Passing `--no-quarantine` avoids the macOS Gatekeeper warning on first launch (or run `xattr -cr /Applications/Pyxis.app` if downloaded manually from Releases).
+> **First launch (Gatekeeper):** Pyxis uses ad-hoc signing without paid Apple Developer ID notarization. If macOS blocks the first launch, run `xattr -cr /Applications/Pyxis.app` once (or open **System Settings → Privacy & Security → Open Anyway**).
 
 ### Upgrade & Uninstall
 
 ```bash
 # Upgrade to the latest version
-brew upgrade --cask --no-quarantine pyxis
+brew upgrade --cask pyxis
 
 # Complete uninstall (removes app, preferences, cache, and summary history)
 brew uninstall --zap pyxis

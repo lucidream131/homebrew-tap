@@ -12,6 +12,12 @@ cask "pyxis" do
 
   app "Pyxis.app"
 
+  caveats <<~EOS
+    Pyxis is ad-hoc signed without paid Apple Developer ID notarization.
+    If macOS Gatekeeper blocks the first launch, run:
+      xattr -cr /Applications/Pyxis.app
+  EOS
+
   zap trash: [
     "~/Library/Application Support/Pyxis",
     "~/Library/Preferences/com.pyxis.app.plist",

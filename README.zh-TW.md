@@ -25,16 +25,16 @@
 ### 安裝（Install）
 
 ```bash
-brew install --cask --no-quarantine lucidream131/tap/pyxis
+brew install --cask lucidream131/tap/pyxis
 ```
 
-> **為什麼需要加上 `--no-quarantine`？** Pyxis 採用 ad-hoc 簽章，尚未加入付費 Apple Developer ID 公證（notarization）。安裝時加上 `--no-quarantine` 可略過 macOS Gatekeeper 首次開啟警告（若您是從 Releases 手動下載 `.zip`，亦可執行 `xattr -cr /Applications/Pyxis.app`）。
+> **首次啟動（Gatekeeper）**：Pyxis 採用 ad-hoc 本機簽章，尚未加入付費 Apple Developer ID 公證（notarization）。若 macOS 攔截首次啟動，請執行一次 `xattr -cr /Applications/Pyxis.app`（或至「系統設定 → 隱私權與安全性」點選「仍要打開」）。
 
 ### 更新與移除（Upgrade & Uninstall）
 
 ```bash
 # 更新至最新版本
-brew upgrade --cask --no-quarantine pyxis
+brew upgrade --cask pyxis
 
 # 完整移除（一併清除應用程式、偏好設定、快取與歷史摘要紀錄）
 brew uninstall --zap pyxis
