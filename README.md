@@ -1,5 +1,7 @@
 # lucidream131 Homebrew Tap
 
+**English** | [繁體中文](README.zh-TW.md)
+
 Official Homebrew Cask distribution tap for macOS apps by [@lucidream131](https://github.com/lucidream131).
 
 ---
